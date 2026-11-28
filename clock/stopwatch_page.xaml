@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:dd="clr-namespace:clock"
+             x:Class="clock.stopwatch_page">
+    
+    <ContentPage.Content>
+        <VerticalStackLayout Spacing="30">
+
+            <dd:clock_view HeightRequest="150" />
+
+            <Label
+                x:Name="x_stopwatch"
+                Text="00:00:00"
+                FontSize="48"
+                HorizontalOptions="Center" />
+            
+            <HorizontalStackLayout
+                Spacing="10"
+                HorizontalOptions="Center">
+
+                <Button Text="Start" Clicked="on_start" />
+                <Button Text="Stop" Clicked="on_stop" />
+                <Button Text="Reset" Clicked="on_reset" />
+
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ContentPage.Content>
+</ContentPage>
